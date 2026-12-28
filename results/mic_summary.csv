@@ -1,0 +1,55 @@
+drug,scope,origin,subset,n,median_MIC,pct_at_highest_S_dilution,highest_S_MIC
+RIF,all UKMYC sites,Pakistan,all catalogue-R,428,8.0,2.8,0.5
+RIF,all UKMYC sites,Pakistan,discordant (phenotype S),31,0.25,38.7,0.5
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),397,8.0,0.0,0.5
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,5056,8.0,1.5,0.5
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),475,0.1199,15.6,0.5
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),4581,16.0,0.0,0.5
+RIF,all UKMYC sites,country missing,all catalogue-R,348,16.0,1.7,0.5
+RIF,all UKMYC sites,country missing,discordant (phenotype S),13,0.25,46.2,0.5
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),335,16.0,0.0,0.5
+RIF,site 06 only,Pakistan,all catalogue-R,428,8.0,2.8,0.5
+RIF,site 06 only,Pakistan,discordant (phenotype S),31,0.25,38.7,0.5
+RIF,site 06 only,Pakistan,concordant R (phenotype R),397,8.0,0.0,0.5
+RIF,site 06 only,non-Pakistan,all catalogue-R,296,8.0,1.4,0.5
+RIF,site 06 only,non-Pakistan,discordant (phenotype S),14,0.1199,28.6,0.5
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),282,8.0,0.0,0.5
+RIF,site 06 only,country missing,all catalogue-R,348,16.0,1.7,0.5
+RIF,site 06 only,country missing,discordant (phenotype S),13,0.25,46.2,0.5
+RIF,site 06 only,country missing,concordant R (phenotype R),335,16.0,0.0,0.5
+INH,all UKMYC sites,Pakistan,all catalogue-R,404,3.2043,1.0,0.10013373469870276
+INH,all UKMYC sites,Pakistan,discordant (phenotype S),13,0.0501,30.8,0.10013373469870276
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),391,3.2043,0.0,0.10013373469870276
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,6037,3.2043,0.9,0.10013373469870276
+INH,all UKMYC sites,non-Pakistan,discordant (phenotype S),116,0.0501,48.3,0.10013373469870276
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),5921,3.2043,0.0,0.10013373469870276
+INH,all UKMYC sites,country missing,all catalogue-R,345,3.2043,0.6,0.10013373469870276
+INH,all UKMYC sites,country missing,discordant (phenotype S),2,0.1001,100.0,0.10013373469870276
+INH,all UKMYC sites,country missing,concordant R (phenotype R),343,3.2043,0.0,0.10013373469870276
+INH,site 06 only,Pakistan,all catalogue-R,404,3.2043,1.0,0.10013373469870276
+INH,site 06 only,Pakistan,discordant (phenotype S),13,0.0501,30.8,0.10013373469870276
+INH,site 06 only,Pakistan,concordant R (phenotype R),391,3.2043,0.0,0.10013373469870276
+INH,site 06 only,non-Pakistan,all catalogue-R,306,3.2043,0.3,0.10013373469870276
+INH,site 06 only,non-Pakistan,discordant (phenotype S),2,0.0501,50.0,0.10013373469870276
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),304,3.2043,0.0,0.10013373469870276
+INH,site 06 only,country missing,all catalogue-R,345,3.2043,0.6,0.10013373469870276
+INH,site 06 only,country missing,discordant (phenotype S),2,0.1001,100.0,0.10013373469870276
+INH,site 06 only,country missing,concordant R (phenotype R),343,3.2043,0.0,0.10013373469870276
+EMB,all UKMYC sites,Pakistan,all catalogue-R,299,4.0,38.1,4.0
+EMB,all UKMYC sites,Pakistan,discordant (phenotype S),163,4.0,69.9,4.0
+EMB,all UKMYC sites,Pakistan,concordant R (phenotype R),136,8.0,0.0,4.0
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,3451,8.0,27.8,4.0
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),1407,4.0,68.2,4.0
+EMB,all UKMYC sites,non-Pakistan,concordant R (phenotype R),2044,8.0,0.0,4.0
+EMB,all UKMYC sites,country missing,all catalogue-R,183,8.0,40.4,4.0
+EMB,all UKMYC sites,country missing,discordant (phenotype S),90,4.0,82.2,4.0
+EMB,all UKMYC sites,country missing,concordant R (phenotype R),93,8.0,0.0,4.0
+EMB,site 06 only,Pakistan,all catalogue-R,299,4.0,38.1,4.0
+EMB,site 06 only,Pakistan,discordant (phenotype S),163,4.0,69.9,4.0
+EMB,site 06 only,Pakistan,concordant R (phenotype R),136,8.0,0.0,4.0
+EMB,site 06 only,non-Pakistan,all catalogue-R,152,4.0,42.8,4.0
+EMB,site 06 only,non-Pakistan,discordant (phenotype S),92,4.0,70.7,4.0
+EMB,site 06 only,non-Pakistan,concordant R (phenotype R),60,8.0,0.0,4.0
+EMB,site 06 only,country missing,all catalogue-R,183,8.0,40.4,4.0
+EMB,site 06 only,country missing,discordant (phenotype S),90,4.0,82.2,4.0
+EMB,site 06 only,country missing,concordant R (phenotype R),93,8.0,0.0,4.0

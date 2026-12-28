@@ -1,0 +1,5 @@
+drug,n_fp,routine_agrees_catalogue_R,routine_agrees_phenotype_S,routine_conflict,no_routine_result,primary_phenotype_source
+RIF,37,14,5,0,18,CRyPTIC:32;WHO2019:4;NEJM2018:1
+INH,15,5,1,0,9,CRyPTIC:13;WHO2019:2
+EMB,183,84,31,0,68,CRyPTIC:166;WHO2019:13;NEJM2018:4
+PZA,34,0,0,0,34,NEJM2018:30;WHO2019:4

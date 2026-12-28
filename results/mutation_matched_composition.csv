@@ -1,0 +1,9 @@
+drug,origin,n,pct_phenotype_R,pct_catalogue_R,FP,phenotype_S_den,pct_catalogue_R_among_phenotype_S,pct_phenotype_S_among_catalogue_R
+RIF,Pakistan,711,72.7,75.1,37,194,19.1,6.9
+RIF,non-Pakistan,38607,29.4,30.9,854,27249,3.1,7.2
+INH,Pakistan,681,74.3,73.0,15,175,8.6,3.0
+INH,non-Pakistan,38233,37.0,36.6,374,24101,1.6,2.7
+EMB,Pakistan,656,32.9,58.4,183,440,41.6,47.8
+EMB,non-Pakistan,34999,14.3,20.6,2518,29981,8.4,34.9
+PZA,Pakistan,444,37.6,41.9,34,277,12.3,18.3
+PZA,non-Pakistan,21990,14.7,15.1,570,18762,3.0,17.1

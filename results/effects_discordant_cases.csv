@@ -1,0 +1,8 @@
+uniqueid,drug,country,lineage,sublineage,primary_source,primary_method_1,primary_method_2,primary_quality,n_dst_rows,dst_summary,n_effects_rows,effects_summary
+site.06.subj.JHL_0098-14.lab.06MIL0456.iso.1,EMB,PAK,lineage3,lineage3,CRyPTIC,liquid media,microdilution plate,HIGH,2,NEJM2018/LJ/R/MEDIUM; CRyPTIC/microdilution plate/S/HIGH,0,NO EFFECTS ROWS
+site.06.subj.MHL_0241-14.lab.06MIL0460.iso.1,EMB,PAK,lineage3,lineage3,CRyPTIC,liquid media,microdilution plate,HIGH,2,NEJM2018/LJ/S/MEDIUM; CRyPTIC/microdilution plate/S/HIGH,0,NO EFFECTS ROWS
+site.06.subj.NHM_0298-14.lab.06MIL0454.iso.1,EMB,PAK,lineage3,lineage3,CRyPTIC,liquid media,microdilution plate,HIGH,2,NEJM2018/LJ/S/MEDIUM; CRyPTIC/microdilution plate/S/HIGH,0,NO EFFECTS ROWS
+site.06.subj.SGD_0046-14.lab.06MIL0850.iso.1,EMB,PAK,lineage1,lineage1.1.3,CRyPTIC,liquid media,microdilution plate,HIGH,1,CRyPTIC/microdilution plate/S/HIGH,0,NO EFFECTS ROWS
+site.06.subj.SKT_0005-14.lab.06MIL0457.iso.1,EMB,PAK,lineage1,lineage1.1.2,CRyPTIC,liquid media,microdilution plate,HIGH,2,NEJM2018/LJ/R/MEDIUM; CRyPTIC/microdilution plate/S/HIGH,0,NO EFFECTS ROWS
+site.06.subj.MHL_0242-14.lab.06MIL0449.iso.1,PZA,PAK,lineage4,lineage4.5,NEJM2018,solid media,LJ,MEDIUM,1,NEJM2018/LJ/S/MEDIUM,0,NO EFFECTS ROWS
+site.06.subj.NHM_0324-14.lab.06MIL0453.iso.1,PZA,PAK,lineage3,lineage3,NEJM2018,solid media,LJ,MEDIUM,1,NEJM2018/LJ/S/MEDIUM,0,NO EFFECTS ROWS

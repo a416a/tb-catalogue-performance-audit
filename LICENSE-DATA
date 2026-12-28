@@ -1,0 +1,13 @@
+Data licence note
+
+This repository does not contain the original CRyPTIC data. The analysis uses
+CRyPTIC Release 3 (v3.4.1), distributed under the Creative Commons Attribution
+4.0 International licence (CC-BY 4.0) via Zenodo:
+
+- Version DOI: 10.5281/zenodo.22128395
+- Collection DOI: 10.5281/zenodo.15679730
+
+Download the data from Zenodo and cite the CRyPTIC consortium and the DOIs
+above when reusing it. Result tables and figures in this repository are derived
+from that CC-BY data and are shared under the same CC-BY 4.0 terms with
+attribution to the CRyPTIC consortium as the data source.

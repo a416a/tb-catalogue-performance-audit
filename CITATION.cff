@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript and the CRyPTIC data source."
+title: "Ethambutol remains the exception: genotype–phenotype discordance, borderline embB mutations and prevalence-dependent performance metrics in genomic tuberculosis drug-resistance prediction"
+authors:
+  - family-names: Azeem
+    given-names: Muhammad
+    orcid: "https://orcid.org/0009-0007-2159-3000"
+    affiliation: "Department of Computer Science, Government College University Faisalabad, Pakistan"
+  - family-names: Zulqarnain
+    given-names: Muhammad
+    email: "janjuasahb51@gmail.com"
+    affiliation: "Department of Bioinformatics, Government College University Faisalabad, Pakistan"
+version: "draft-v9"
+date-released: "2026-12-28"
+license: MIT
+references:
+  - type: dataset
+    title: "CRyPTIC Release 3 (v3.4.1)"
+    doi: "10.5281/zenodo.22128395"
+  - type: dataset
+    title: "CRyPTIC data collection"
+    doi: "10.5281/zenodo.15679730"

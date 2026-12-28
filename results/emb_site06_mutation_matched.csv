@@ -1,0 +1,13 @@
+mutation,stratum,n_with_site06_phenotype,n_phenotype_S,n_phenotype_R,pct_S,pct_S_lo,pct_S_hi
+embB M306I,Pakistan,113,72,41,63.7,54.5,72.0
+embB M306I,non-Pakistan,31,25,6,80.6,63.7,90.8
+embB M306I,country missing,81,54,27,66.7,55.9,76.0
+embB M306V,Pakistan,101,28,73,27.7,19.9,37.1
+embB M306V,non-Pakistan,37,16,21,43.2,28.7,59.1
+embB M306V,country missing,44,10,34,22.7,12.8,37.0
+embB Q497R (flag),Pakistan,15,11,4,73.3,48.0,89.1
+embB Q497R (flag),non-Pakistan,16,3,13,18.8,6.6,43.0
+embB Q497R (flag),country missing,13,5,8,38.5,17.7,64.5
+POOLED any grade-1 R mutation,Pakistan,292,158,134,54.1,48.4,59.7
+POOLED any grade-1 R mutation,non-Pakistan,111,62,49,55.9,46.6,64.7
+POOLED any grade-1 R mutation,country missing,183,90,93,49.2,42.0,56.4

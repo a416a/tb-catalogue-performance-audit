@@ -1,0 +1,303 @@
+drug,scope,origin,subset,log2MIC,MIC,n,pct_of_subset
+RIF,all UKMYC sites,Pakistan,all catalogue-R,-4.06,0.05995400745782904,10,2.3
+RIF,all UKMYC sites,Pakistan,all catalogue-R,-3.06,0.11990801491565804,4,0.9
+RIF,all UKMYC sites,Pakistan,all catalogue-R,-2.0,0.25,5,1.2
+RIF,all UKMYC sites,Pakistan,all catalogue-R,-1.0,0.5,12,2.8
+RIF,all UKMYC sites,Pakistan,all catalogue-R,0.0,1.0,13,3.0
+RIF,all UKMYC sites,Pakistan,all catalogue-R,1.0,2.0,12,2.8
+RIF,all UKMYC sites,Pakistan,all catalogue-R,2.0,4.0,12,2.8
+RIF,all UKMYC sites,Pakistan,all catalogue-R,3.0,8.0,359,83.9
+RIF,all UKMYC sites,Pakistan,all catalogue-R,4.0,16.0,1,0.2
+RIF,all UKMYC sites,Pakistan,discordant (phenotype S),-4.06,0.05995400745782904,10,32.3
+RIF,all UKMYC sites,Pakistan,discordant (phenotype S),-3.06,0.11990801491565804,4,12.9
+RIF,all UKMYC sites,Pakistan,discordant (phenotype S),-2.0,0.25,5,16.1
+RIF,all UKMYC sites,Pakistan,discordant (phenotype S),-1.0,0.5,12,38.7
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),0.0,1.0,13,3.3
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),1.0,2.0,12,3.0
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),2.0,4.0,12,3.0
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),3.0,8.0,359,90.4
+RIF,all UKMYC sites,Pakistan,concordant R (phenotype R),4.0,16.0,1,0.3
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,-5.06,0.02997700372891452,28,0.6
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,-4.06,0.05995400745782904,169,3.3
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,-3.06,0.11990801491565804,125,2.5
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,-2.0,0.25,79,1.6
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,-1.0,0.5,74,1.5
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,0.0,1.0,70,1.4
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,1.0,2.0,89,1.8
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,2.0,4.0,103,2.0
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,3.0,8.0,1978,39.1
+RIF,all UKMYC sites,non-Pakistan,all catalogue-R,4.0,16.0,2341,46.3
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),-5.06,0.02997700372891452,28,5.9
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),-4.06,0.05995400745782904,169,35.6
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),-3.06,0.11990801491565804,125,26.3
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),-2.0,0.25,79,16.6
+RIF,all UKMYC sites,non-Pakistan,discordant (phenotype S),-1.0,0.5,74,15.6
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),0.0,1.0,70,1.5
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),1.0,2.0,89,1.9
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),2.0,4.0,103,2.2
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),3.0,8.0,1978,43.2
+RIF,all UKMYC sites,non-Pakistan,concordant R (phenotype R),4.0,16.0,2341,51.1
+RIF,all UKMYC sites,country missing,all catalogue-R,-3.06,0.11990801491565804,3,0.9
+RIF,all UKMYC sites,country missing,all catalogue-R,-2.0,0.25,4,1.1
+RIF,all UKMYC sites,country missing,all catalogue-R,-1.0,0.5,6,1.7
+RIF,all UKMYC sites,country missing,all catalogue-R,0.0,1.0,7,2.0
+RIF,all UKMYC sites,country missing,all catalogue-R,1.0,2.0,8,2.3
+RIF,all UKMYC sites,country missing,all catalogue-R,2.0,4.0,10,2.9
+RIF,all UKMYC sites,country missing,all catalogue-R,3.0,8.0,26,7.5
+RIF,all UKMYC sites,country missing,all catalogue-R,4.0,16.0,284,81.6
+RIF,all UKMYC sites,country missing,discordant (phenotype S),-3.06,0.11990801491565804,3,23.1
+RIF,all UKMYC sites,country missing,discordant (phenotype S),-2.0,0.25,4,30.8
+RIF,all UKMYC sites,country missing,discordant (phenotype S),-1.0,0.5,6,46.2
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),0.0,1.0,7,2.1
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),1.0,2.0,8,2.4
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),2.0,4.0,10,3.0
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),3.0,8.0,26,7.8
+RIF,all UKMYC sites,country missing,concordant R (phenotype R),4.0,16.0,284,84.8
+RIF,site 06 only,Pakistan,all catalogue-R,-4.06,0.05995400745782904,10,2.3
+RIF,site 06 only,Pakistan,all catalogue-R,-3.06,0.11990801491565804,4,0.9
+RIF,site 06 only,Pakistan,all catalogue-R,-2.0,0.25,5,1.2
+RIF,site 06 only,Pakistan,all catalogue-R,-1.0,0.5,12,2.8
+RIF,site 06 only,Pakistan,all catalogue-R,0.0,1.0,13,3.0
+RIF,site 06 only,Pakistan,all catalogue-R,1.0,2.0,12,2.8
+RIF,site 06 only,Pakistan,all catalogue-R,2.0,4.0,12,2.8
+RIF,site 06 only,Pakistan,all catalogue-R,3.0,8.0,359,83.9
+RIF,site 06 only,Pakistan,all catalogue-R,4.0,16.0,1,0.2
+RIF,site 06 only,Pakistan,discordant (phenotype S),-4.06,0.05995400745782904,10,32.3
+RIF,site 06 only,Pakistan,discordant (phenotype S),-3.06,0.11990801491565804,4,12.9
+RIF,site 06 only,Pakistan,discordant (phenotype S),-2.0,0.25,5,16.1
+RIF,site 06 only,Pakistan,discordant (phenotype S),-1.0,0.5,12,38.7
+RIF,site 06 only,Pakistan,concordant R (phenotype R),0.0,1.0,13,3.3
+RIF,site 06 only,Pakistan,concordant R (phenotype R),1.0,2.0,12,3.0
+RIF,site 06 only,Pakistan,concordant R (phenotype R),2.0,4.0,12,3.0
+RIF,site 06 only,Pakistan,concordant R (phenotype R),3.0,8.0,359,90.4
+RIF,site 06 only,Pakistan,concordant R (phenotype R),4.0,16.0,1,0.3
+RIF,site 06 only,non-Pakistan,all catalogue-R,-4.06,0.05995400745782904,1,0.3
+RIF,site 06 only,non-Pakistan,all catalogue-R,-3.06,0.11990801491565804,7,2.4
+RIF,site 06 only,non-Pakistan,all catalogue-R,-2.0,0.25,2,0.7
+RIF,site 06 only,non-Pakistan,all catalogue-R,-1.0,0.5,4,1.4
+RIF,site 06 only,non-Pakistan,all catalogue-R,0.0,1.0,9,3.0
+RIF,site 06 only,non-Pakistan,all catalogue-R,1.0,2.0,2,0.7
+RIF,site 06 only,non-Pakistan,all catalogue-R,2.0,4.0,3,1.0
+RIF,site 06 only,non-Pakistan,all catalogue-R,3.0,8.0,194,65.5
+RIF,site 06 only,non-Pakistan,all catalogue-R,4.0,16.0,74,25.0
+RIF,site 06 only,non-Pakistan,discordant (phenotype S),-4.06,0.05995400745782904,1,7.1
+RIF,site 06 only,non-Pakistan,discordant (phenotype S),-3.06,0.11990801491565804,7,50.0
+RIF,site 06 only,non-Pakistan,discordant (phenotype S),-2.0,0.25,2,14.3
+RIF,site 06 only,non-Pakistan,discordant (phenotype S),-1.0,0.5,4,28.6
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),0.0,1.0,9,3.2
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),1.0,2.0,2,0.7
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),2.0,4.0,3,1.1
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),3.0,8.0,194,68.8
+RIF,site 06 only,non-Pakistan,concordant R (phenotype R),4.0,16.0,74,26.2
+RIF,site 06 only,country missing,all catalogue-R,-3.06,0.11990801491565804,3,0.9
+RIF,site 06 only,country missing,all catalogue-R,-2.0,0.25,4,1.1
+RIF,site 06 only,country missing,all catalogue-R,-1.0,0.5,6,1.7
+RIF,site 06 only,country missing,all catalogue-R,0.0,1.0,7,2.0
+RIF,site 06 only,country missing,all catalogue-R,1.0,2.0,8,2.3
+RIF,site 06 only,country missing,all catalogue-R,2.0,4.0,10,2.9
+RIF,site 06 only,country missing,all catalogue-R,3.0,8.0,26,7.5
+RIF,site 06 only,country missing,all catalogue-R,4.0,16.0,284,81.6
+RIF,site 06 only,country missing,discordant (phenotype S),-3.06,0.11990801491565804,3,23.1
+RIF,site 06 only,country missing,discordant (phenotype S),-2.0,0.25,4,30.8
+RIF,site 06 only,country missing,discordant (phenotype S),-1.0,0.5,6,46.2
+RIF,site 06 only,country missing,concordant R (phenotype R),0.0,1.0,7,2.1
+RIF,site 06 only,country missing,concordant R (phenotype R),1.0,2.0,8,2.4
+RIF,site 06 only,country missing,concordant R (phenotype R),2.0,4.0,10,3.0
+RIF,site 06 only,country missing,concordant R (phenotype R),3.0,8.0,26,7.8
+RIF,site 06 only,country missing,concordant R (phenotype R),4.0,16.0,284,84.8
+INH,all UKMYC sites,Pakistan,all catalogue-R,-5.32,0.025033433674675684,3,0.7
+INH,all UKMYC sites,Pakistan,all catalogue-R,-4.32,0.05006686734935137,6,1.5
+INH,all UKMYC sites,Pakistan,all catalogue-R,-3.32,0.10013373469870276,4,1.0
+INH,all UKMYC sites,Pakistan,all catalogue-R,-2.32,0.20026746939740553,6,1.5
+INH,all UKMYC sites,Pakistan,all catalogue-R,-1.32,0.400534938794811,5,1.2
+INH,all UKMYC sites,Pakistan,all catalogue-R,-0.32,0.8010698775896221,12,3.0
+INH,all UKMYC sites,Pakistan,all catalogue-R,0.68,1.6021397551792442,78,19.3
+INH,all UKMYC sites,Pakistan,all catalogue-R,1.68,3.204279510358488,290,71.8
+INH,all UKMYC sites,Pakistan,discordant (phenotype S),-5.32,0.025033433674675684,3,23.1
+INH,all UKMYC sites,Pakistan,discordant (phenotype S),-4.32,0.05006686734935137,6,46.2
+INH,all UKMYC sites,Pakistan,discordant (phenotype S),-3.32,0.10013373469870276,4,30.8
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),-2.32,0.20026746939740553,6,1.5
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),-1.32,0.400534938794811,5,1.3
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),-0.32,0.8010698775896221,12,3.1
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),0.68,1.6021397551792442,78,19.9
+INH,all UKMYC sites,Pakistan,concordant R (phenotype R),1.68,3.204279510358488,290,74.2
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-5.32,0.025033433674675684,30,0.5
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-4.32,0.05006686734935137,30,0.5
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-3.32,0.10013373469870276,56,0.9
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-2.32,0.20026746939740553,308,5.1
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-1.32,0.400534938794811,264,4.4
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,-0.32,0.8010698775896221,315,5.2
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,0.68,1.6021397551792442,1602,26.5
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,1.68,3.204279510358488,2511,41.6
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,2.68,6.408559020716977,370,6.1
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,3.68,12.817118041433954,212,3.5
+INH,all UKMYC sites,non-Pakistan,all catalogue-R,4.68,25.6342360828679,339,5.6
+INH,all UKMYC sites,non-Pakistan,discordant (phenotype S),-5.32,0.025033433674675684,30,25.9
+INH,all UKMYC sites,non-Pakistan,discordant (phenotype S),-4.32,0.05006686734935137,30,25.9
+INH,all UKMYC sites,non-Pakistan,discordant (phenotype S),-3.32,0.10013373469870276,56,48.3
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),-2.32,0.20026746939740553,308,5.2
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),-1.32,0.400534938794811,264,4.5
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),-0.32,0.8010698775896221,315,5.3
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),0.68,1.6021397551792442,1602,27.1
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),1.68,3.204279510358488,2511,42.4
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),2.68,6.408559020716977,370,6.2
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),3.68,12.817118041433954,212,3.6
+INH,all UKMYC sites,non-Pakistan,concordant R (phenotype R),4.68,25.6342360828679,339,5.7
+INH,all UKMYC sites,country missing,all catalogue-R,-3.32,0.10013373469870276,2,0.6
+INH,all UKMYC sites,country missing,all catalogue-R,-2.32,0.20026746939740553,18,5.2
+INH,all UKMYC sites,country missing,all catalogue-R,-1.32,0.400534938794811,16,4.6
+INH,all UKMYC sites,country missing,all catalogue-R,-0.32,0.8010698775896221,5,1.4
+INH,all UKMYC sites,country missing,all catalogue-R,0.68,1.6021397551792442,36,10.4
+INH,all UKMYC sites,country missing,all catalogue-R,1.68,3.204279510358488,119,34.5
+INH,all UKMYC sites,country missing,all catalogue-R,2.68,6.408559020716977,70,20.3
+INH,all UKMYC sites,country missing,all catalogue-R,3.68,12.817118041433954,33,9.6
+INH,all UKMYC sites,country missing,all catalogue-R,4.68,25.6342360828679,46,13.3
+INH,all UKMYC sites,country missing,discordant (phenotype S),-3.32,0.10013373469870276,2,100.0
+INH,all UKMYC sites,country missing,concordant R (phenotype R),-2.32,0.20026746939740553,18,5.2
+INH,all UKMYC sites,country missing,concordant R (phenotype R),-1.32,0.400534938794811,16,4.7
+INH,all UKMYC sites,country missing,concordant R (phenotype R),-0.32,0.8010698775896221,5,1.5
+INH,all UKMYC sites,country missing,concordant R (phenotype R),0.68,1.6021397551792442,36,10.5
+INH,all UKMYC sites,country missing,concordant R (phenotype R),1.68,3.204279510358488,119,34.7
+INH,all UKMYC sites,country missing,concordant R (phenotype R),2.68,6.408559020716977,70,20.4
+INH,all UKMYC sites,country missing,concordant R (phenotype R),3.68,12.817118041433954,33,9.6
+INH,all UKMYC sites,country missing,concordant R (phenotype R),4.68,25.6342360828679,46,13.4
+INH,site 06 only,Pakistan,all catalogue-R,-5.32,0.025033433674675684,3,0.7
+INH,site 06 only,Pakistan,all catalogue-R,-4.32,0.05006686734935137,6,1.5
+INH,site 06 only,Pakistan,all catalogue-R,-3.32,0.10013373469870276,4,1.0
+INH,site 06 only,Pakistan,all catalogue-R,-2.32,0.20026746939740553,6,1.5
+INH,site 06 only,Pakistan,all catalogue-R,-1.32,0.400534938794811,5,1.2
+INH,site 06 only,Pakistan,all catalogue-R,-0.32,0.8010698775896221,12,3.0
+INH,site 06 only,Pakistan,all catalogue-R,0.68,1.6021397551792442,78,19.3
+INH,site 06 only,Pakistan,all catalogue-R,1.68,3.204279510358488,290,71.8
+INH,site 06 only,Pakistan,discordant (phenotype S),-5.32,0.025033433674675684,3,23.1
+INH,site 06 only,Pakistan,discordant (phenotype S),-4.32,0.05006686734935137,6,46.2
+INH,site 06 only,Pakistan,discordant (phenotype S),-3.32,0.10013373469870276,4,30.8
+INH,site 06 only,Pakistan,concordant R (phenotype R),-2.32,0.20026746939740553,6,1.5
+INH,site 06 only,Pakistan,concordant R (phenotype R),-1.32,0.400534938794811,5,1.3
+INH,site 06 only,Pakistan,concordant R (phenotype R),-0.32,0.8010698775896221,12,3.1
+INH,site 06 only,Pakistan,concordant R (phenotype R),0.68,1.6021397551792442,78,19.9
+INH,site 06 only,Pakistan,concordant R (phenotype R),1.68,3.204279510358488,290,74.2
+INH,site 06 only,non-Pakistan,all catalogue-R,-5.32,0.025033433674675684,1,0.3
+INH,site 06 only,non-Pakistan,all catalogue-R,-3.32,0.10013373469870276,1,0.3
+INH,site 06 only,non-Pakistan,all catalogue-R,-2.32,0.20026746939740553,9,2.9
+INH,site 06 only,non-Pakistan,all catalogue-R,-1.32,0.400534938794811,4,1.3
+INH,site 06 only,non-Pakistan,all catalogue-R,-0.32,0.8010698775896221,6,2.0
+INH,site 06 only,non-Pakistan,all catalogue-R,0.68,1.6021397551792442,62,20.3
+INH,site 06 only,non-Pakistan,all catalogue-R,1.68,3.204279510358488,177,57.8
+INH,site 06 only,non-Pakistan,all catalogue-R,2.68,6.408559020716977,10,3.3
+INH,site 06 only,non-Pakistan,all catalogue-R,3.68,12.817118041433954,16,5.2
+INH,site 06 only,non-Pakistan,all catalogue-R,4.68,25.6342360828679,20,6.5
+INH,site 06 only,non-Pakistan,discordant (phenotype S),-5.32,0.025033433674675684,1,50.0
+INH,site 06 only,non-Pakistan,discordant (phenotype S),-3.32,0.10013373469870276,1,50.0
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),-2.32,0.20026746939740553,9,3.0
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),-1.32,0.400534938794811,4,1.3
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),-0.32,0.8010698775896221,6,2.0
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),0.68,1.6021397551792442,62,20.4
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),1.68,3.204279510358488,177,58.2
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),2.68,6.408559020716977,10,3.3
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),3.68,12.817118041433954,16,5.3
+INH,site 06 only,non-Pakistan,concordant R (phenotype R),4.68,25.6342360828679,20,6.6
+INH,site 06 only,country missing,all catalogue-R,-3.32,0.10013373469870276,2,0.6
+INH,site 06 only,country missing,all catalogue-R,-2.32,0.20026746939740553,18,5.2
+INH,site 06 only,country missing,all catalogue-R,-1.32,0.400534938794811,16,4.6
+INH,site 06 only,country missing,all catalogue-R,-0.32,0.8010698775896221,5,1.4
+INH,site 06 only,country missing,all catalogue-R,0.68,1.6021397551792442,36,10.4
+INH,site 06 only,country missing,all catalogue-R,1.68,3.204279510358488,119,34.5
+INH,site 06 only,country missing,all catalogue-R,2.68,6.408559020716977,70,20.3
+INH,site 06 only,country missing,all catalogue-R,3.68,12.817118041433954,33,9.6
+INH,site 06 only,country missing,all catalogue-R,4.68,25.6342360828679,46,13.3
+INH,site 06 only,country missing,discordant (phenotype S),-3.32,0.10013373469870276,2,100.0
+INH,site 06 only,country missing,concordant R (phenotype R),-2.32,0.20026746939740553,18,5.2
+INH,site 06 only,country missing,concordant R (phenotype R),-1.32,0.400534938794811,16,4.7
+INH,site 06 only,country missing,concordant R (phenotype R),-0.32,0.8010698775896221,5,1.5
+INH,site 06 only,country missing,concordant R (phenotype R),0.68,1.6021397551792442,36,10.5
+INH,site 06 only,country missing,concordant R (phenotype R),1.68,3.204279510358488,119,34.7
+INH,site 06 only,country missing,concordant R (phenotype R),2.68,6.408559020716977,70,20.4
+INH,site 06 only,country missing,concordant R (phenotype R),3.68,12.817118041433954,33,9.6
+INH,site 06 only,country missing,concordant R (phenotype R),4.68,25.6342360828679,46,13.4
+EMB,all UKMYC sites,Pakistan,all catalogue-R,-1.0,0.5,3,1.0
+EMB,all UKMYC sites,Pakistan,all catalogue-R,0.0,1.0,7,2.3
+EMB,all UKMYC sites,Pakistan,all catalogue-R,1.0,2.0,39,13.0
+EMB,all UKMYC sites,Pakistan,all catalogue-R,2.0,4.0,114,38.1
+EMB,all UKMYC sites,Pakistan,all catalogue-R,3.0,8.0,107,35.8
+EMB,all UKMYC sites,Pakistan,all catalogue-R,4.0,16.0,29,9.7
+EMB,all UKMYC sites,Pakistan,discordant (phenotype S),-1.0,0.5,3,1.8
+EMB,all UKMYC sites,Pakistan,discordant (phenotype S),0.0,1.0,7,4.3
+EMB,all UKMYC sites,Pakistan,discordant (phenotype S),1.0,2.0,39,23.9
+EMB,all UKMYC sites,Pakistan,discordant (phenotype S),2.0,4.0,114,69.9
+EMB,all UKMYC sites,Pakistan,concordant R (phenotype R),3.0,8.0,107,78.7
+EMB,all UKMYC sites,Pakistan,concordant R (phenotype R),4.0,16.0,29,21.3
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,-4.06,0.05995400745782904,2,0.1
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,-2.0,0.25,22,0.6
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,-1.0,0.5,95,2.8
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,0.0,1.0,118,3.4
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,1.0,2.0,210,6.1
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,2.0,4.0,960,27.8
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,3.0,8.0,1208,35.0
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,4.0,16.0,732,21.2
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,5.0,32.0,95,2.8
+EMB,all UKMYC sites,non-Pakistan,all catalogue-R,6.0,64.0,9,0.3
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),-4.06,0.05995400745782904,2,0.1
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),-2.0,0.25,22,1.6
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),-1.0,0.5,95,6.8
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),0.0,1.0,118,8.4
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),1.0,2.0,210,14.9
+EMB,all UKMYC sites,non-Pakistan,discordant (phenotype S),2.0,4.0,960,68.2
+EMB,all UKMYC sites,non-Pakistan,concordant R (phenotype R),3.0,8.0,1208,59.1
+EMB,all UKMYC sites,non-Pakistan,concordant R (phenotype R),4.0,16.0,732,35.8
+EMB,all UKMYC sites,non-Pakistan,concordant R (phenotype R),5.0,32.0,95,4.6
+EMB,all UKMYC sites,non-Pakistan,concordant R (phenotype R),6.0,64.0,9,0.4
+EMB,all UKMYC sites,country missing,all catalogue-R,0.0,1.0,4,2.2
+EMB,all UKMYC sites,country missing,all catalogue-R,1.0,2.0,12,6.6
+EMB,all UKMYC sites,country missing,all catalogue-R,2.0,4.0,74,40.4
+EMB,all UKMYC sites,country missing,all catalogue-R,3.0,8.0,65,35.5
+EMB,all UKMYC sites,country missing,all catalogue-R,4.0,16.0,22,12.0
+EMB,all UKMYC sites,country missing,all catalogue-R,5.0,32.0,5,2.7
+EMB,all UKMYC sites,country missing,all catalogue-R,6.0,64.0,1,0.5
+EMB,all UKMYC sites,country missing,discordant (phenotype S),0.0,1.0,4,4.4
+EMB,all UKMYC sites,country missing,discordant (phenotype S),1.0,2.0,12,13.3
+EMB,all UKMYC sites,country missing,discordant (phenotype S),2.0,4.0,74,82.2
+EMB,all UKMYC sites,country missing,concordant R (phenotype R),3.0,8.0,65,69.9
+EMB,all UKMYC sites,country missing,concordant R (phenotype R),4.0,16.0,22,23.7
+EMB,all UKMYC sites,country missing,concordant R (phenotype R),5.0,32.0,5,5.4
+EMB,all UKMYC sites,country missing,concordant R (phenotype R),6.0,64.0,1,1.1
+EMB,site 06 only,Pakistan,all catalogue-R,-1.0,0.5,3,1.0
+EMB,site 06 only,Pakistan,all catalogue-R,0.0,1.0,7,2.3
+EMB,site 06 only,Pakistan,all catalogue-R,1.0,2.0,39,13.0
+EMB,site 06 only,Pakistan,all catalogue-R,2.0,4.0,114,38.1
+EMB,site 06 only,Pakistan,all catalogue-R,3.0,8.0,107,35.8
+EMB,site 06 only,Pakistan,all catalogue-R,4.0,16.0,29,9.7
+EMB,site 06 only,Pakistan,discordant (phenotype S),-1.0,0.5,3,1.8
+EMB,site 06 only,Pakistan,discordant (phenotype S),0.0,1.0,7,4.3
+EMB,site 06 only,Pakistan,discordant (phenotype S),1.0,2.0,39,23.9
+EMB,site 06 only,Pakistan,discordant (phenotype S),2.0,4.0,114,69.9
+EMB,site 06 only,Pakistan,concordant R (phenotype R),3.0,8.0,107,78.7
+EMB,site 06 only,Pakistan,concordant R (phenotype R),4.0,16.0,29,21.3
+EMB,site 06 only,non-Pakistan,all catalogue-R,-1.0,0.5,1,0.7
+EMB,site 06 only,non-Pakistan,all catalogue-R,0.0,1.0,2,1.3
+EMB,site 06 only,non-Pakistan,all catalogue-R,1.0,2.0,24,15.8
+EMB,site 06 only,non-Pakistan,all catalogue-R,2.0,4.0,65,42.8
+EMB,site 06 only,non-Pakistan,all catalogue-R,3.0,8.0,35,23.0
+EMB,site 06 only,non-Pakistan,all catalogue-R,4.0,16.0,20,13.2
+EMB,site 06 only,non-Pakistan,all catalogue-R,5.0,32.0,5,3.3
+EMB,site 06 only,non-Pakistan,discordant (phenotype S),-1.0,0.5,1,1.1
+EMB,site 06 only,non-Pakistan,discordant (phenotype S),0.0,1.0,2,2.2
+EMB,site 06 only,non-Pakistan,discordant (phenotype S),1.0,2.0,24,26.1
+EMB,site 06 only,non-Pakistan,discordant (phenotype S),2.0,4.0,65,70.7
+EMB,site 06 only,non-Pakistan,concordant R (phenotype R),3.0,8.0,35,58.3
+EMB,site 06 only,non-Pakistan,concordant R (phenotype R),4.0,16.0,20,33.3
+EMB,site 06 only,non-Pakistan,concordant R (phenotype R),5.0,32.0,5,8.3
+EMB,site 06 only,country missing,all catalogue-R,0.0,1.0,4,2.2
+EMB,site 06 only,country missing,all catalogue-R,1.0,2.0,12,6.6
+EMB,site 06 only,country missing,all catalogue-R,2.0,4.0,74,40.4
+EMB,site 06 only,country missing,all catalogue-R,3.0,8.0,65,35.5
+EMB,site 06 only,country missing,all catalogue-R,4.0,16.0,22,12.0
+EMB,site 06 only,country missing,all catalogue-R,5.0,32.0,5,2.7
+EMB,site 06 only,country missing,all catalogue-R,6.0,64.0,1,0.5
+EMB,site 06 only,country missing,discordant (phenotype S),0.0,1.0,4,4.4
+EMB,site 06 only,country missing,discordant (phenotype S),1.0,2.0,12,13.3
+EMB,site 06 only,country missing,discordant (phenotype S),2.0,4.0,74,82.2
+EMB,site 06 only,country missing,concordant R (phenotype R),3.0,8.0,65,69.9
+EMB,site 06 only,country missing,concordant R (phenotype R),4.0,16.0,22,23.7
+EMB,site 06 only,country missing,concordant R (phenotype R),5.0,32.0,5,5.4
+EMB,site 06 only,country missing,concordant R (phenotype R),6.0,64.0,1,1.1
